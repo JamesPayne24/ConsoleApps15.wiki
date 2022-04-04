@@ -32,14 +32,17 @@ The user can:-
 *to be replaced by the student*
 ![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
 ## Testing (18 marks)
-*Just add a screen shot of the 9 features listed*
-### Black Box Testing
-*NONE*
+![Testing](https://github.com/JamesPayne24/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Test%201.png)
+![Testing](https://github.com/JamesPayne24/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Test%202.png)
+![Testing](https://github.com/JamesPayne24/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Test%204.png)
+![Testing](https://github.com/JamesPayne24/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Test%205.png)
+![Testing](https://github.com/JamesPayne24/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Test%207.png)
+![Testing](https://github.com/JamesPayne24/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20test%203.png)
 ## Evaluation (10 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. One Improvement would be to add a web app option.
+2. One limitation is the inability to save posts.
+3. One extension i would like to add would be to file a report.
+4. One extension i would like to add is a follow/subscribe option.
+5. One limitation is having to manually refresh your feed.
 
